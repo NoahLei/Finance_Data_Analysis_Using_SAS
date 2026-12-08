@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-08T04:37:40.388889Z",
+  "_captured_run_id": "r_71dba5fc35bc4b1789aaf00c8e0441fc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.STUDENTS1 has 5 observations and 2 variables.",
+    "NOTE: The data set WORK.STUDENTS2 has 5 observations and 2 variables.",
+    "NOTE: The data set WORK.STUDENTS_1_2 has 10 observations and 3 variables.",
+    "NOTE: PROC PRINT data=WORK.STUDENTS_1_2"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

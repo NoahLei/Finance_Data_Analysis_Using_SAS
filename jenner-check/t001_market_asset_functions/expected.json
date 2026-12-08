@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-08T04:37:38.379986Z",
+  "_captured_run_id": "r_32d0990273e547dba8e7634dc8e5ec25",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MARKET_ASSET has 20 observations and 9 variables.",
+    "NOTE: PROC PRINT data=WORK.MARKET_ASSET",
+    "NOTE: PROC PRINT elapsed:",
+    "NOTE: The data set WORK.MARKET_ASSET_V1 has 20 observations and 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,92 @@
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                      Data Set Name        SASHELP.STOCKS         Observations          699
+                      Member Type          DATA                   Variables             8
+                      Engine               PARQUET                Indexes               0
+                      Created              12/08/2026 04:37:48    Deleted Observations  0
+                      Last Modified        12/08/2026 04:37:48    Compressed            NO
+                      Protection                                  Sorted                NO
+                      Data Set Type
+                      Label                Monthly Stock Prices (synthetic, SASHELP.STOCKS shape)
+                      Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+           Filename           /tmp/work/r_644c8e8c8b864686bc112500eb4e4768/tmp/jenner-jenhelp/stocks.parquet
+           Release Created    1.5.136
+           Host Created       LINUX
+           Inode Number       2985890
+           Access Permission  rw-r--r--
+           File Size (bytes)  26839
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                  #    Variable    Type    Len    Format        Label
+
+                                  8    AdjClose    Num       8    DOLLAR10.2    Close
+                                  6    Close       Num       8
+                                  2    Date        Num       8    DATE7.
+                                  4    High        Num       8
+                                  5    Low         Num       8
+                                  3    Open        Num       8
+                                  1    Stock       Char      9
+                                  7    Volume      Num       8
+
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                      Data Set Name        SASHELP.STOCKS         Observations          699
+                      Member Type          DATA                   Variables             8
+                      Engine               PARQUET                Indexes               0
+                      Created              12/08/2026 04:37:48    Deleted Observations  0
+                      Last Modified        12/08/2026 04:37:48    Compressed            NO
+                      Protection                                  Sorted                NO
+                      Data Set Type
+                      Label                Monthly Stock Prices (synthetic, SASHELP.STOCKS shape)
+                      Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+           Filename           /tmp/work/r_644c8e8c8b864686bc112500eb4e4768/tmp/jenner-jenhelp/stocks.parquet
+           Release Created    1.5.136
+           Host Created       LINUX
+           Inode Number       2985890
+           Access Permission  rw-r--r--
+           File Size (bytes)  26839
+
+
+                                              Variables in Creation Order
+
+                                  #    Variable    Type    Len    Format        Label
+
+                                  1    Stock       Char      9
+                                  2    Date        Num       8    DATE7.
+                                  3    Open        Num       8
+                                  4    High        Num       8
+                                  5    Low         Num       8
+                                  6    Close       Num       8
+                                  7    Volume      Num       8
+                                  8    AdjClose    Num       8    DOLLAR10.2    Close
+
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                                    Alphabetic List of Variables for SASHELP.STOCKS
+
+                                     AdjClose Close Date High Low Open Stock Volume
+
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     4
+
+                                                 The CONTENTS Procedure
+
+                                               Variables in Creation Order
+
+                                     Stock Date Open High Low Close Volume AdjClose
+

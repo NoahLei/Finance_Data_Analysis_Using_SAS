@@ -1,0 +1,191 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data students1;
+5          input name $ maths;
+6          cards;
+12         ;
+NOTE: DATA WORK.STUDENTS1
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.STUDENTS1 has 5 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+13         data students2;
+14         input name $ science;
+15         cards;
+21         ;
+22
+NOTE: DATA WORK.STUDENTS2
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.STUDENTS2 has 5 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+23         /* Appending the dataset*/
+24         Data Students_1_2;
+25         set students1 students2;
+26         run;
+NOTE: DATA WORK.STUDENTS_1_2
+
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTS1.
+NOTE: There were 5 observations read from the data set WORK.STUDENTS2.
+NOTE: The data set WORK.STUDENTS_1_2 has 10 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+27
+28         proc print data=Students_1_2;
+29         run;
+NOTE: PROC PRINT data=WORK.STUDENTS_1_2
+
+
+NOTE: There were 10 observations read from the data set WORK.STUDENTS_1_2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+30
+31
+32
+33         /* Merging Example*/
+34         proc sort data=students1;
+35         by name;
+36         run;
+NOTE: PROC SORT data=WORK.STUDENTS1
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTS1.
+NOTE: The data set WORK.STUDENTS1 has 5 observations and 2 variables.
+NOTE: PROC SORT statement used.
+37         proc sort data=students2;
+38         by name;
+39         run;
+NOTE: PROC SORT data=WORK.STUDENTS2
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTS2.
+NOTE: The data set WORK.STUDENTS2 has 5 observations and 2 variables.
+NOTE: PROC SORT statement used.
+40
+41         data studentmerge;
+42         Merge students1 students2;
+43         by name;
+44         run;
+NOTE: DATA WORK.STUDENTMERGE
+
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTS1.
+NOTE: There were 5 observations read from the data set WORK.STUDENTS2.
+NOTE: The data set WORK.STUDENTMERGE has 7 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+45
+46         proc print data=studentmerge;
+47         run;
+NOTE: PROC PRINT data=WORK.STUDENTMERGE
+
+
+NOTE: There were 7 observations read from the data set WORK.STUDENTMERGE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+48
+49         /* Merging with conditions*/
+50         proc sort data=students1;
+51         by name;
+52         run;
+NOTE: PROC SORT data=WORK.STUDENTS1
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTS1.
+NOTE: The data set WORK.STUDENTS1 has 5 observations and 2 variables.
+NOTE: PROC SORT statement used.
+53         proc sort data=students2;
+54         by name;
+55         run;
+NOTE: PROC SORT data=WORK.STUDENTS2
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTS2.
+NOTE: The data set WORK.STUDENTS2 has 5 observations and 2 variables.
+NOTE: PROC SORT statement used.
+56
+57         data studentmerge1;
+58         Merge students1(in=a) students2(in=b);
+59         by name;
+60         if a;
+61         run;
+NOTE: DATA WORK.STUDENTMERGE1
+
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTS1.
+NOTE: There were 5 observations read from the data set WORK.STUDENTS2.
+NOTE: The data set WORK.STUDENTMERGE1 has 5 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+62
+63         proc print data= studentmerge1;
+64         run;
+NOTE: PROC PRINT data=WORK.STUDENTMERGE1
+
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTMERGE1.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+65
+66         /* Merging with condition2*/
+67         data studentmerge2;
+68         Merge students1(in=a) students2(in=b);
+69         by name;
+70         if b;
+71         run;
+NOTE: DATA WORK.STUDENTMERGE2
+
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTS1.
+NOTE: There were 5 observations read from the data set WORK.STUDENTS2.
+NOTE: The data set WORK.STUDENTMERGE2 has 5 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+72         proc print data= studentmerge2;
+73         run;
+NOTE: PROC PRINT data=WORK.STUDENTMERGE2
+
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTMERGE2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+74
+75         /* Merging with condition3*/
+76         data studentmerge3;
+77         Merge students1(in=a) students2(in=b);
+78         by name;
+79         if a and b;
+80         run;
+NOTE: DATA WORK.STUDENTMERGE3
+
+
+NOTE: There were 5 observations read from the data set WORK.STUDENTS1.
+NOTE: There were 5 observations read from the data set WORK.STUDENTS2.
+NOTE: The data set WORK.STUDENTMERGE3 has 3 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+81
+82         proc print data= studentmerge3;
+83         run;
+NOTE: PROC PRINT data=WORK.STUDENTMERGE3
+
+
+NOTE: There were 3 observations read from the data set WORK.STUDENTMERGE3.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+84

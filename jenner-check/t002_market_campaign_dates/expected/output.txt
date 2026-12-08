@@ -1,0 +1,32 @@
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     1
+
+                          Camp_                            Duration_    Duration_    Duration_
+                            ID     Name                       days        months       weeks
+
+                             1     Citrix WP_Q1_13 CPG        -278           -9          -40
+                             2     Evergreen WP27 CPG          -59           -2           -9
+                             3     Stratus WP CPG             -256           -9          -36
+                             4     Oco WP_PAN CPG             -256           -9          -36
+                             5     DTI wp CPG                -3279         -108         -469
+                             6     APSFC yourlessthan$2          .            .            .
+                             7     Hubspot WP CPG             -303          -10          -43
+                             8     Info WP CPG                   4            0            1
+                             9     Cognos WP CPG             -3285         -108         -469
+                            10     HP WP CPG                    -5            0           -1
+
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     2
+
+ Camp_                                                                                                start_    start_
+   ID     Name                    start_date      end_date    Category            reach     budget     month     year
+
+    1     Citrix WP_Q1_13 CPG     10/25/2021    01/20/2021    Technology           36.6    15396.0      10       2021
+    2     Evergreen WP27 CPG      11/01/2021    09/03/2021    Technology           36.6     9603.0      11       2021
+    3     Stratus WP CPG          11/06/2021    02/23/2021    Technology           36.6    19173.0      11       2021
+    4     Oco WP_PAN CPG          11/06/2021    02/23/2021    Technology           36.6     5305.0      11       2021
+    5     DTI wp CPG              11/08/2021    11/16/2012    Business/Finance    100.0     2735.0      11       2021
+    6     APSFC yourlessthan$2             .    11/09/2021    11/9/2021              .        36.6       .          .
+    7     Hubspot WP CPG          11/10/2021    01/11/2021    Technology           36.6     2144.0      11       2021
+    8     Info WP CPG             11/10/2021    11/14/2021    Marketing            69.2     6657.0      11       2021
+    9     Cognos WP CPG           11/10/2021    11/12/2012    Technology           38.5     8783.0      11       2021
+   10     HP WP CPG               11/11/2021    11/06/2021    Technology           29.4     1414.0      11       2021
+
