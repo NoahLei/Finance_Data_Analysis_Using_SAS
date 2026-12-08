@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_contents_stocks",
+  "source_file": "Functions_Procs.sas",
+  "source_blob_sha": "ead73ca24844167c968f59a059d02c70283e8f96",
+  "source_commit": "b976ce8156880a53f0dd15c79ad0f0c3a671810a",
+  "notes": "PROC CONTENTS on sashelp.stocks, unmodified"
+}

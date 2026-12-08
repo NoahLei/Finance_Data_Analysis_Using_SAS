@@ -1,0 +1,55 @@
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     1
+
+                                            Obs    name    maths    science
+
+                                              1    Andy      78         .
+                                              2    Bill      90         .
+                                              3    Mark      80         .
+                                              4    Jeff      75         .
+                                              5    John      60         .
+                                              6    Andy       .        56
+                                              7    Bill       .        75
+                                              8    Mark       .        78
+                                              9    Fred       .        86
+                                             10    Alex       .        77
+
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     2
+
+                                            Obs    name    maths    science
+
+                                             1     Alex       .        77
+                                             2     Andy      78        56
+                                             3     Bill      90        75
+                                             4     Fred       .        86
+                                             5     Jeff      75         .
+                                             6     John      60         .
+                                             7     Mark      80        78
+
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     3
+
+                                            Obs    name    maths    science
+
+                                             1     Andy      78        56
+                                             2     Bill      90        75
+                                             3     Jeff      75         .
+                                             4     John      60         .
+                                             5     Mark      80        78
+
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     4
+
+                                            Obs    name    maths    science
+
+                                             1     Alex       .        77
+                                             2     Andy      78        56
+                                             3     Bill      90        75
+                                             4     Fred       .        86
+                                             5     Mark      80        78
+
+                                                   The Jenner System               04:37 Tuesday, December 8, 2026     5
+
+                                            Obs    name    maths    science
+
+                                             1     Andy      78        56
+                                             2     Bill      90        75
+                                             3     Mark      80        78
+

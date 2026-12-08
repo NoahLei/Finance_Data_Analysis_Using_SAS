@@ -1,0 +1,77 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* PROC IMPORT of Market_campaign.csv replaced by the same columns as inline rows */
+5          data market_campaign;
+6          infile datalines dsd truncover;
+7          input Camp_ID Name :$40. start_date :mmddyy10. end_date :mmddyy10. Category :$30. reach budget;
+8          format start_date end_date mmddyy10.;
+9          datalines;
+30         ;
+31         run;
+NOTE: DATA WORK.MARKET_CAMPAIGN
+
+NOTE: Processing inline DATALINES (20 lines)
+NOTE: Invalid data for start_date in line 15 24-43.
+NOTE: Invalid data for reach in line 15 65-74.
+RULE:     ----+----1----+----2----+----3----+----4----+----5----+----6----+----7----+----8----+----9
+15        6,APSFC yourlessthan$2,Unlimiteddomains CPG,11/9/2021,11/9/2021,Technology,36.6,1937
+Camp_ID=6 Name=APSFC yourlessthan$2 start_date=. end_date=11/09/2021 Category=11/9/2021 reach=. budget=36.6 _ERROR_=1
+_N_=6
+
+NOTE: The data set WORK.MARKET_CAMPAIGN has 20 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+32
+33         /* Date Functions*/
+34         data market_campaign_v1;
+35         set market_campaign;
+36         Duration_days=INTCK('day',start_date,end_date);
+37         Duration_months=INTCK('month',start_date,end_date);
+38         Duration_weeks=INTCK('week',start_date,end_date);
+39         run;
+NOTE: DATA WORK.MARKET_CAMPAIGN_V1
+
+
+NOTE: There were 20 observations read from the data set WORK.MARKET_CAMPAIGN.
+NOTE: The data set WORK.MARKET_CAMPAIGN_V1 has 20 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+40
+41         proc print data=market_campaign_v1(obs=10) noobs;
+42         var camp_id name Duration_days  Duration_months Duration_weeks;
+43         run;
+NOTE: PROC PRINT data=WORK.MARKET_CAMPAIGN_V1
+
+
+NOTE: There were 10 observations read from the data set WORK.MARKET_CAMPAIGN_V1.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+44
+45         data market_campaign_v2;
+46         set market_campaign;
+47         start_month=month(start_date);
+48         start_year=year(start_date);
+49         run;
+NOTE: DATA WORK.MARKET_CAMPAIGN_V2
+
+
+NOTE: There were 20 observations read from the data set WORK.MARKET_CAMPAIGN.
+NOTE: The data set WORK.MARKET_CAMPAIGN_V2 has 20 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+50
+51         proc print data=market_campaign_v2(obs=10) noobs;
+52         run;
+NOTE: PROC PRINT data=WORK.MARKET_CAMPAIGN_V2
+
+
+NOTE: There were 10 observations read from the data set WORK.MARKET_CAMPAIGN_V2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
